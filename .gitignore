@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.tsbuildinfo
+server/snapshots/
+
+# Secrets & credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
